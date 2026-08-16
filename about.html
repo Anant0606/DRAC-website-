@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - DRAC Robotics Club</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            cyan: '#00f2fe',
+                            blue: '#4facfe',
+                            dark: '#0a0d14',
+                            card: '#121824',
+                            border: '#1e293b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .bg-grid-pattern {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+        .glow-effect:hover {
+            box-shadow: 0 0 30px -5px rgba(0, 242, 254, 0.35);
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-slate-200 font-sans antialiased bg-grid-pattern min-h-screen flex flex-col justify-between selection:bg-cyan-500 selection:text-black">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-brand-dark/80 border-b border-brand-border">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-4">
+                <div class="relative w-10 h-10 rounded-full border-2 border-slate-400/80 bg-gradient-to-tr from-slate-900 via-brand-card to-slate-800 flex items-center justify-center shadow-lg shadow-cyan-500/30 overflow-hidden">
+                    <div class="absolute inset-1 rounded-full border border-slate-600/50"></div>
+                    <div class="relative z-10 flex items-center justify-center text-cyan-400">
+                        <i class="fa-solid fa-crow text-lg text-cyan-400"></i>
+                    </div>
+                </div>
+
+                <div class="flex flex-col">
+                    <span class="font-bold text-xl tracking-wider text-white">DRAC</span>
+                    <span class="text-xs text-cyan-400 font-medium -mt-1">ABOUT LAB</span>
+                </div>
+            </a>
+            
+            <a href="index.html" class="text-slate-400 hover:text-cyan-400 text-sm font-semibold flex items-center gap-2 transition-colors">
+                <i class="fa-solid fa-arrow-left"></i> Back to Main Site
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-6 py-12 flex-grow w-full">
+        
+        <!-- Hero Header -->
+        <div class="mb-16">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-semibold uppercase tracking-wider mb-4">
+                <i class="fa-solid fa-circle-info"></i> Who We Are
+            </span>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">
+                Pioneering Next-Gen <span class="text-cyan-400">Robotics & Automation</span>
+            </h1>
+            <p class="text-slate-400 max-w-3xl leading-relaxed text-base">
+                DRAC is a student-driven hardware and software innovation hub dedicated to advancing robotics, autonomous control, embedded systems, and industrial automation.
+            </p>
+        </div>
+
+        <!-- Vision, Mission & Values Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+            
+            <!-- Vision Card -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-6 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-lg bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 text-xl mb-6">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Our Vision</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        To build a collaborative ecosystem where aspiring engineers transform theoretical robotics concepts into high-impact, real-world hardware solutions.
+                    </p>
+                </div>
+                <div class="border-t border-brand-border/60 pt-4 text-xs font-mono text-cyan-400">
+                    // Innovation Driven
+                </div>
+            </div>
+
+            <!-- Mission Card -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-6 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-lg bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 text-xl mb-6">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Our Mission</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Empower students through hands-on fabrication, embedded C++/Python programming, sensor integration, PID tuning, and national robotics competitions.
+                    </p>
+                </div>
+                <div class="border-t border-brand-border/60 pt-4 text-xs font-mono text-blue-400">
+                    // Hands-On Execution
+                </div>
+            </div>
+
+            <!-- Culture Card -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-6 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-xl mb-6">
+                        <i class="fa-solid fa-diagram-project"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Core Pillars</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Blending mechatronics hardware, modern software development, peer mentorship, and community workshops to nurture hardware innovators.
+                    </p>
+                </div>
+                <div class="border-t border-brand-border/60 pt-4 text-xs font-mono text-emerald-400">
+                    // Community First
+                </div>
+            </div>
+
+        </div>
+
+        <!-- NEW SECTION: Working Moments & Memorable Logs -->
+        <section class="mb-20">
+            <div class="mb-10">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-purple-500/30 bg-purple-500/10 text-purple-400 text-xs font-semibold uppercase tracking-wider mb-3">
+                    <i class="fa-solid fa-camera"></i> Lab Life & Milestones
+                </span>
+                <h2 class="text-3xl font-extrabold text-white">Memorable Build Moments</h2>
+                <p class="text-slate-400 text-sm mt-1">A look behind the scenes at our lab sessions, prototype testing, and late-night engineering runs.</p>
+            </div>
+
+            <!-- Moments Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Moment 1 -->
+                <div class="bg-brand-card border border-brand-border rounded-xl overflow-hidden glow-effect transition-all flex flex-col justify-between">
+                    <div>
+                        <!-- Image Container: Replace 'moment1.jpg' with your actual image path -->
+                        <div class="relative h-48 w-full bg-slate-900 overflow-hidden border-b border-brand-border">
+                            <img src="moment1.jpg" alt="Initial Chassis Assembly" class="w-full h-full object-cover transition-transform duration-300 hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=800&auto=format&fit=crop';">
+                            <span class="absolute top-3 right-3 bg-brand-dark/80 text-cyan-400 text-[10px] font-mono px-2 py-1 rounded border border-cyan-500/30 backdrop-blur-sm">
+                                LAB LOG #01
+                            </span>
+                        </div>
+                        
+                        <!-- Briefing Content -->
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-white mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-screwdriver-wrench text-cyan-400 text-sm"></i> Hardware Chassis Assembly
+                            </h3>
+                            <p class="text-slate-400 text-xs leading-relaxed">
+                                Framing and mounting the motor drivers for our autonomous line-tracker prototype. Spent hours aligning gearboxes for maximum torque output.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2 border-t border-brand-border/40 text-[11px] font-mono text-slate-500 flex justify-between">
+                        <span>Phase: Mechanical Fabrication</span>
+                    </div>
+                </div>
+
+                <!-- Moment 2 -->
+                <div class="bg-brand-card border border-brand-border rounded-xl overflow-hidden glow-effect transition-all flex flex-col justify-between">
+                    <div>
+                        <!-- Image Container: Replace 'moment2.jpg' with your actual image path -->
+                        <div class="relative h-48 w-full bg-slate-900 overflow-hidden border-b border-brand-border">
+                            <img src="moment2.jpg" alt="Sensor Calibration & Soldering" class="w-full h-full object-cover transition-transform duration-300 hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?q=80&w=800&auto=format&fit=crop';">
+                            <span class="absolute top-3 right-3 bg-brand-dark/80 text-blue-400 text-[10px] font-mono px-2 py-1 rounded border border-blue-500/30 backdrop-blur-sm">
+                                LAB LOG #02
+                            </span>
+                        </div>
+                        
+                        <!-- Briefing Content -->
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-white mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-microchip text-blue-400 text-sm"></i> Circuit Soldering & Debugging
+                            </h3>
+                            <p class="text-slate-400 text-xs leading-relaxed">
+                                Wiring custom PCB shields for the ESP32 and testing ultrasonic sensors (HC-SR04) for the obstacle-sensing rover.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2 border-t border-brand-border/40 text-[11px] font-mono text-slate-500 flex justify-between">
+                        <span>Phase: Circuitry & Wiring</span>
+                    </div>
+                </div>
+
+                <!-- Moment 3 -->
+                <div class="bg-brand-card border border-brand-border rounded-xl overflow-hidden glow-effect transition-all flex flex-col justify-between">
+                    <div>
+                        <!-- Image Container: Replace 'moment3.jpg' with your actual image path -->
+                        <div class="relative h-48 w-full bg-slate-900 overflow-hidden border-b border-brand-border">
+                            <img src="moment3.jpg" alt="GPS Drone Calibration Flight" class="w-full h-full object-cover transition-transform duration-300 hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1527977966376-1c8408f9f108?q=80&w=800&auto=format&fit=crop';">
+                            <span class="absolute top-3 right-3 bg-brand-dark/80 text-emerald-400 text-[10px] font-mono px-2 py-1 rounded border border-emerald-500/30 backdrop-blur-sm">
+                                LAB LOG #03
+                            </span>
+                        </div>
+                        
+                        <!-- Briefing Content -->
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-white mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-plane-up text-emerald-400 text-sm"></i> Field Testing & Flight Trials
+                            </h3>
+                            <p class="text-slate-400 text-xs leading-relaxed">
+                                Testing outdoor GPS lock and altitude-hold PID tuning for our custom drone. Achieved stable position hold after multiple tuning iterations.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2 border-t border-brand-border/40 text-[11px] font-mono text-slate-500 flex justify-between">
+                        <span>Phase: Field Testing & Tuning</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Technical Focus Areas -->
+        <section class="bg-brand-card border border-brand-border rounded-2xl p-8 md:p-12 mb-16 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-cyan-500/5 rounded-full filter blur-3xl pointer-events-none"></div>
+            
+            <div class="mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-2">Technical Focus & Domains</h2>
+                <p class="text-slate-400 text-sm">Technologies and engineering branches actively developed at the DRAC lab.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                
+                <div class="bg-brand-dark/60 border border-brand-border p-4 rounded-lg">
+                    <i class="fa-solid fa-microchip text-cyan-400 text-2xl mb-3"></i>
+                    <h4 class="text-white font-semibold text-sm mb-1">Embedded Systems</h4>
+                    <p class="text-xs text-slate-500">Arduino, ESP32, STM32 & custom PCB prototyping.</p>
+                </div>
+
+                <div class="bg-brand-dark/60 border border-brand-border p-4 rounded-lg">
+                    <i class="fa-solid fa-robot text-blue-400 text-2xl mb-3"></i>
+                    <h4 class="text-white font-semibold text-sm mb-1">Autonomous Control</h4>
+                    <p class="text-xs text-slate-500">PID tuning, line tracking, obstacle avoidance & GPS flight.</p>
+                </div>
+
+                <div class="bg-brand-dark/60 border border-brand-border p-4 rounded-lg">
+                    <i class="fa-solid fa-wifi text-emerald-400 text-2xl mb-3"></i>
+                    <h4 class="text-white font-semibold text-sm mb-1">IoT & Automation</h4>
+                    <p class="text-xs text-slate-500">Wireless telemetry, remote sensors & PLC simulation.</p>
+                </div>
+
+                <div class="bg-brand-dark/60 border border-brand-border p-4 rounded-lg">
+                    <i class="fa-solid fa-laptop-code text-purple-400 text-2xl mb-3"></i>
+                    <h4 class="text-white font-semibold text-sm mb-1">Robotics Software</h4>
+                    <p class="text-xs text-slate-500">C++, Python, ROS framework & algorithm development.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Call to Action Banner -->
+        <section class="text-center py-12 px-6 border border-brand-border bg-gradient-to-b from-brand-card to-brand-dark rounded-2xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-3">Ready to Build with DRAC?</h2>
+            <p class="text-slate-400 text-sm max-w-xl mx-auto mb-6">
+                Whether you want to write robotics code, assemble circuit boards, or design 3D mechanical models, there's a spot for you in our community.
+            </p>
+            <div class="flex items-center justify-center gap-4 flex-wrap">
+                <a href="https://chat.whatsapp.com/GQJf0FT32cV4F3H6EBsQh4?s=sh&p=a&ilr=0" target="_blank" class="px-6 py-3 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold rounded-lg text-sm flex items-center gap-2 transition-all">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Join Community Group
+                </a>
+                <a href="projects.html" class="px-6 py-3 border border-brand-border bg-brand-card hover:border-slate-600 text-slate-200 font-semibold rounded-lg text-sm transition-all">
+                    Explore Our Projects
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-brand-border py-8 px-6 bg-brand-dark/50">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <p>© 2026 DRAC Robotics Club. Built for makers & innovators.</p>
+            <div class="flex items-center gap-6">
+                <a href="https://chat.whatsapp.com/GQJf0FT32cV4F3H6EBsQh4?s=sh&p=a&ilr=0" target="_blank" class="text-emerald-400 hover:text-emerald-300 flex items-center gap-1 font-medium">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Join WhatsApp Group
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

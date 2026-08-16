@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Team - DRAC Robotics Club</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            cyan: '#00f2fe',
+                            blue: '#4facfe',
+                            dark: '#0a0d14',
+                            card: '#121824',
+                            border: '#1e293b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .bg-grid-pattern {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+        .glow-effect:hover {
+            box-shadow: 0 0 30px -5px rgba(0, 242, 254, 0.35);
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-slate-200 font-sans antialiased bg-grid-pattern min-h-screen flex flex-col justify-between selection:bg-cyan-500 selection:text-black">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-brand-dark/80 border-b border-brand-border">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-4">
+                <div class="relative w-10 h-10 rounded-full border-2 border-slate-400/80 bg-gradient-to-tr from-slate-900 via-brand-card to-slate-800 flex items-center justify-center shadow-lg shadow-cyan-500/30 overflow-hidden">
+                    <div class="absolute inset-1 rounded-full border border-slate-600/50"></div>
+                    <div class="relative z-10 flex items-center justify-center text-cyan-400">
+                        <i class="fa-solid fa-crow text-lg text-cyan-400"></i>
+                    </div>
+                </div>
+
+                <div class="flex flex-col">
+                    <span class="font-bold text-xl tracking-wider text-white">DRAC</span>
+                    <span class="text-xs text-cyan-400 font-medium -mt-1">EXECUTIVE BOARD</span>
+                </div>
+            </a>
+            
+            <a href="index.html" class="text-slate-400 hover:text-cyan-400 text-sm font-semibold flex items-center gap-2 transition-colors">
+                <i class="fa-solid fa-arrow-left"></i> Back to Main Site
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-6 py-12 flex-grow w-full">
+        
+        <!-- Page Title Header -->
+        <div class="mb-12">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-semibold uppercase tracking-wider mb-4">
+                <i class="fa-solid fa-users-gear"></i> Leadership Core
+            </span>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">
+                Meet the Executive Leads
+            </h1>
+            <p class="text-slate-400 max-w-3xl leading-relaxed">
+                The core committee driving technical innovations, hardware operations, media outreach, and automated systems for DRAC.
+            </p>
+        </div>
+
+        <!-- 4 Core Team Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+
+            <!-- Card 1: Team Leader -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-6 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <!-- Photo 1: Ravishankar -->
+                    <div class="relative w-32 h-32 mx-auto mb-6 rounded-full overflow-hidden border-2 border-cyan-500/50 shadow-lg shadow-cyan-500/20">
+                        <img src="leader.jpg" alt="Ravishankar - Team Leader" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="text-center mb-4">
+                        <span class="text-[10px] font-mono uppercase bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 px-2.5 py-0.5 rounded-md">
+                            Executive
+                        </span>
+                        <h3 class="text-xl font-bold text-white mt-2">Ravishankar</h3>
+                        <p class="text-xs font-semibold text-cyan-400 tracking-wide uppercase">Team Leader</p>
+                    </div>
+
+                    <p class="text-slate-400 text-xs leading-relaxed mb-6 text-center">
+                        Directs overall club vision, oversees hardware initiatives, handles institutional coordination, and manages major hackathons.
+                    </p>
+                </div>
+
+                <div class="border-t border-brand-border/60 pt-4 flex items-center justify-between text-xs text-slate-400">
+                    <span class="font-mono text-[11px] text-slate-500">Core Lead</span>
+                    <div class="flex items-center gap-3">
+                        <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-linkedin text-sm"></i></a>
+                        <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-github text-sm"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Technical Lead -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-6 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <!-- Photo 2: Anant Raj -->
+                    <div class="relative w-32 h-32 mx-auto mb-6 rounded-full overflow-hidden border-2 border-blue-500/50 shadow-lg shadow-blue-500/20">
+                        <img src="tech-lead.jpg" alt="Anant Raj - Technical Lead" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="text-center mb-4">
+                        <span class="text-[10px] font-mono uppercase bg-blue-500/10 text-blue-400 border border-blue-500/30 px-2.5 py-0.5 rounded-md">
+                            Engineering
+                        </span>
+                        <h3 class="text-xl font-bold text-white mt-2">Anant Raj</h3>
+                        <p class="text-xs font-semibold text-blue-400 tracking-wide uppercase">Technical Lead</p>
+                    </div>
+
+                    <p class="text-slate-400 text-xs leading-relaxed mb-6 text-center">
+                        Architects embedded systems firmware, guides circuit topology, manages Git repositories, and runs coding bootcamps.
+                    </p>
+                </div>
+
+                <div class="border-t border-brand-border/60 pt-4 flex items-center justify-between text-xs text-slate-400">
+                    <span class="font-mono text-[11px] text-slate-500">C++ / ROS / ESP32</span>
+                    <div class="flex items-center gap-3">
+                        <a href="https://www.linkedin.com/in/anant-raj-295830314?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-linkedin text-sm"></i></a>
+                        <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-github text-sm"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: PR Manager Lead -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-6 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <!-- Photo 3: Rajnish Raj -->
+                    <div class="relative w-32 h-32 mx-auto mb-6 rounded-full overflow-hidden border-2 border-emerald-500/50 shadow-lg shadow-emerald-500/20">
+                        <img src="pr-lead.jpg" alt="Rajnish Raj - PR Manager Lead" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="text-center mb-4">
+                        <span class="text-[10px] font-mono uppercase bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 px-2.5 py-0.5 rounded-md">
+                            Outreach
+                        </span>
+                        <h3 class="text-xl font-bold text-white mt-2">Rajnish Raj</h3>
+                        <p class="text-xs font-semibold text-emerald-400 tracking-wide uppercase">PR Manager Lead</p>
+                    </div>
+
+                    <p class="text-slate-400 text-xs leading-relaxed mb-6 text-center">
+                        Heads public relations, handles social media marketing, coordinates member onboarding, and manages WhatsApp community channels.
+                    </p>
+                </div>
+
+                <div class="border-t border-brand-border/60 pt-4 flex items-center justify-between text-xs text-slate-400">
+                    <span class="font-mono text-[11px] text-slate-500">Outreach Lead</span>
+                    <div class="flex items-center gap-3">
+                        <a href="https://chat.whatsapp.com/GQJf0FT32cV4F3H6EBsQh4?s=sh&p=a&ilr=0" target="_blank" class="hover:text-emerald-400 transition-colors"><i class="fa-brands fa-whatsapp text-sm"></i></a>
+                        <a href="https://www.linkedin.com/in/rajnish-raj-2458063a1?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fa-brands fa-linkedin text-sm"></i></a>
+                        <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-github text-sm"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Automation Lead -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-6 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <!-- Photo 4: Dilkhush Kumar -->
+                    <div class="relative w-32 h-32 mx-auto mb-6 rounded-full overflow-hidden border-2 border-purple-500/50 shadow-lg shadow-purple-500/20">
+                        <img src="automation-lead.jpg" alt="Dilkhush Kumar - Automation Lead" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="text-center mb-4">
+                        <span class="text-[10px] font-mono uppercase bg-purple-500/10 text-purple-400 border border-purple-500/30 px-2.5 py-0.5 rounded-md">
+                            Systems
+                        </span>
+                        <h3 class="text-xl font-bold text-white mt-2">Dilkhush Kumar</h3>
+                        <p class="text-xs font-semibold text-purple-400 tracking-wide uppercase">Automation Lead</p>
+                    </div>
+
+                    <p class="text-slate-400 text-xs leading-relaxed mb-6 text-center">
+                        Specializes in industrial automation, sensor calibration, IoT telemetry pipelines, PID motion loops, and autonomous systems logic.
+                    </p>
+                </div>
+
+                <div class="border-t border-brand-border/60 pt-4 flex items-center justify-between text-xs text-slate-400">
+                    <span class="font-mono text-[11px] text-slate-500">Automation & IoT</span>
+                    <div class="flex items-center gap-3">
+                        <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-linkedin text-sm"></i></a>
+                        <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-github text-sm"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-brand-border py-8 px-6 bg-brand-dark/50">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <p>© 2026 DRAC Robotics Club. Built for makers & innovators.</p>
+            <div class="flex items-center gap-6">
+                <a href="https://chat.whatsapp.com/GQJf0FT32cV4F3H6EBsQh4?s=sh&p=a&ilr=0" target="_blank" class="text-emerald-400 hover:text-emerald-300 flex items-center gap-1 font-medium">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Join WhatsApp Group
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

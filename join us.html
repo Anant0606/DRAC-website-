@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Hub & Community - DRAC</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            cyan: '#00f2fe',
+                            blue: '#4facfe',
+                            dark: '#0a0d14',
+                            card: '#121824',
+                            border: '#1e293b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .bg-grid-pattern {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+        .glow-effect:hover {
+            box-shadow: 0 0 35px 0px rgba(0, 242, 254, 0.45);
+        }
+    </style>
+</head>
+
+<body class="bg-brand-dark text-slate-200 font-sans antialiased bg-grid-pattern min-h-screen flex flex-col justify-between selection:bg-cyan-500 selection:text-black">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-brand-dark/80 border-b border-brand-border">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="relative w-12 h-12 rounded-full border-2 border-slate-400/80 bg-gradient-to-tr from-slate-900 via-brand-card to-slate-800 flex items-center justify-center shadow-lg shadow-cyan-500/30 overflow-hidden group">
+                    <div class="absolute inset-1 rounded-full border border-slate-600/50"></div>
+                    <div class="relative z-10 flex items-center justify-center text-cyan-400 drop-shadow-[0_0_8px_rgba(0,242,254,0.8)]">
+                        <i class="fa-solid fa-crow text-xl text-cyan-400"></i>
+                    </div>
+                </div>
+                <span class="font-bold text-xl tracking-wider text-white">DYNAMIC ROBOTICS AUTOMATION<span class="text-cyan-400">.CLUB</span></span>
+            </a>
+            
+            <a href="index.html" class="text-slate-400 hover:text-cyan-400 text-sm font-semibold flex items-center gap-2 transition-colors">
+                <i class="fa-solid fa-arrow-left"></i> Back to Home
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-16 px-6 flex-grow w-full max-w-6xl mx-auto">
+        
+        <!-- Header Title -->
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-semibold uppercase tracking-wider mb-4">
+                <i class="fa-solid fa-share-nodes"></i> Official Channels
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight mb-4">
+                Connect With DRAC
+            </h1>
+            <p class="text-slate-400 text-sm md:text-base leading-relaxed">
+                Choose your preferred channel below to join project discussions, receive live workshop alerts, or message our team directly.
+            </p>
+        </div>
+
+        <!-- 4 Platforms Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+
+            <!-- 1. Discord Server -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-8 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 flex items-center justify-center text-2xl shadow-lg shadow-indigo-500/20">
+                            <i class="fa-brands fa-discord"></i>
+                        </div>
+                        <span class="text-xs font-mono uppercase bg-indigo-500/10 text-indigo-400 border border-indigo-500/30 px-3 py-1 rounded-md">Live Chat</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Discord Server</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        Join technical channels, participate in ROS / Embedded debugging sessions, and voice chat with lab members.
+                    </p>
+                </div>
+                <a href="https://discord.gg/YOUR_DISCORD_INVITE_LINK" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm rounded-lg transition-all flex items-center justify-center gap-2 shadow-lg shadow-indigo-600/25">
+                    <span>Join Discord Server</span>
+                    <i class="fa-solid fa-up-right-from-square text-xs"></i>
+                </a>
+            </div>
+
+            <!-- 2. WhatsApp Community -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-8 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center text-2xl shadow-lg shadow-emerald-500/20">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <span class="text-xs font-mono uppercase bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 px-3 py-1 rounded-md">Announcements</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">WhatsApp Community</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        Get instant alerts for workshops, competition schedules, lab timings, and executive updates directly on WhatsApp.
+                    </p>
+                </div>
+                <a href="https://chat.whatsapp.com/GQJf0FT32cV4F3H6EBsQh4?s=sh&p=a&ilr=0" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm rounded-lg transition-all flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20">
+                    <span>Join WhatsApp Group</span>
+                    <i class="fa-solid fa-up-right-from-square text-xs"></i>
+                </a>
+            </div>
+
+            <!-- 3. Instagram Community -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-8 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-xl bg-pink-500/10 border border-pink-500/30 text-pink-400 flex items-center justify-center text-2xl shadow-lg shadow-pink-500/20">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                        <span class="text-xs font-mono uppercase bg-pink-500/10 text-pink-400 border border-pink-500/30 px-3 py-1 rounded-md">Media & Highlights</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Instagram Channel</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        Follow project reels, event photos, hackathon victories, and behind-the-scenes footage from our robotics lab.
+                    </p>
+                </div>
+                <a href="https://www.instagram.com/d.r.a.c._26/" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 bg-gradient-to-r from-pink-500 to-rose-600 hover:from-pink-400 hover:to-rose-500 text-white font-bold text-sm rounded-lg transition-all flex items-center justify-center gap-2 shadow-lg shadow-pink-500/20">
+                    <span>Follow on Instagram</span>
+                    <i class="fa-solid fa-up-right-from-square text-xs"></i>
+                </a>
+            </div>
+
+            <!-- 4. DM via Email -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-8 glow-effect transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 flex items-center justify-center text-2xl shadow-lg shadow-cyan-500/20">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <span class="text-xs font-mono uppercase bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 px-3 py-1 rounded-md">Direct Contact</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Direct Mail (DM)</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        Email our team directly at <span class="text-cyan-400 font-mono">drac8785@gmail.com</span> for sponsorships, collaborations, or technical queries.
+                    </p>
+                </div>
+                <a href="mailto:drac8785@gmail.com?subject=Inquiry%20from%20DRAC%20Website" class="w-full py-3.5 bg-cyan-500 hover:bg-cyan-400 text-black font-bold text-sm rounded-lg transition-all flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/25">
+                    <span>Send Direct Email</span>
+                    <i class="fa-solid fa-paper-plane text-xs"></i>
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-brand-border py-8 px-6 bg-brand-dark/50">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <p>© 2026 Powered by DRAC.</p>
+            <div class="flex gap-6">
+                <a href="https://github.com/drac8785-eng" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 text-base" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/d.r.a.c._26/" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 text-base"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://youtube.com/@drac_26?si=gxUTtl836F5_NtnF" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 text-base"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
